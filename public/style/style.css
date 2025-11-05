@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  color: #2c2c2c;
+  background: #f8f5f2; /* soft beige background */
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  border-radius: 6px;
+  padding-bottom: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* Header */
+.header {
+  background: #3d3d3d; /* elegant charcoal */
+  color: #fff;
+  padding: 2.2rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-radius: 6px 6px 0 0;
+}
+
+.header-left h1 {
+  font-size: 2.4rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.header-left p {
+  margin-top: 0.7rem;
+  font-size: 0.95rem;
+}
+
+.header-right {
+  flex: 2 1 300px;
+  font-size: 0.95rem;
+  padding-left: 1rem;
+  text-align: justify;
+}
+
+/* Section */
+section {
+  padding: 1.8rem 2rem;
+  border-top: 1px solid #ddd;
+}
+
+section h2 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: #3d3d3d;
+}
+
+/* Lists */
+ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+}
+
+ul li {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+/* Job Titles */
+.job-title {
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+  margin-top: 0.5rem;
+}
+
+/* Divider */
+.divider {
+  height: 1px;
+  background-color: #3d3d3d;
+  width: 100%;
+  margin: 12px 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    text-align: left;
+    padding-top: 2rem;
+  }
+
+  .header-right {
+    padding-left: 0;
+    margin-top: 1rem;
+  }
+
+  section {
+    padding: 1.2rem 1rem;
+  }
+}
